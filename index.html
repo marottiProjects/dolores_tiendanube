@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F2">
+<title>Dolores BA · Fragancias para el hogar</title>
+<meta name="description" content="Difusores, velas naturales y perfumes de ambiente elaborados en Buenos Aires con esencias de grado perfumístico.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232F2A24'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23B08D57' stroke-width='1.5'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%23B08D57'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#app">Ir al contenido</a>
+
+<div class="promo">Envío sin cargo desde $60.000 · 3 cuotas sin interés</div>
+
+<header class="hdr">
+  <div class="hdr-bar">
+
+    <button class="icon-btn hdr-menu" type="button" aria-label="Abrir menú" aria-expanded="false" data-drawer-open>
+      <span class="ico-burger" aria-hidden="true"></span>
+    </button>
+
+    <form class="hdr-search" role="search" onsubmit="return false">
+      <span class="ico-search" aria-hidden="true"></span>
+      <input type="search" placeholder="Buscar fragancia" aria-label="Buscar fragancia">
+    </form>
+
+    <a class="logo" href="#/" data-nav>
+      <span class="logo-mark" aria-hidden="true">D</span>
+      <span class="logo-word">DOLORES</span>
+      <span class="logo-sub">BUENOS AIRES</span>
+    </a>
+
+    <div class="hdr-actions">
+      <a class="hdr-login" href="#/ingresar" data-nav>Ingresar</a>
+      <button class="icon-btn hdr-search-toggle" type="button" aria-label="Buscar" data-search-toggle>
+        <span class="ico-search" aria-hidden="true"></span>
+      </button>
+      <a class="cart-btn" href="#/carrito" data-nav aria-label="Ver carrito">
+        <span class="ico-bag" aria-hidden="true"></span>
+        <span class="cart-label">Carrito</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+
+  </div>
+
+  <form class="hdr-search-mobile" role="search" hidden onsubmit="return false">
+    <span class="ico-search" aria-hidden="true"></span>
+    <input type="search" placeholder="Buscar fragancia" aria-label="Buscar fragancia">
+  </form>
+
+  <nav class="hdr-nav" aria-label="Categorías">
+    <div class="hdr-nav-track" data-nav-links></div>
+  </nav>
+</header>
+
+<div class="drawer-scrim" hidden data-drawer-close></div>
+<aside class="drawer" id="drawer" hidden aria-label="Menú">
+  <div class="drawer-top">
+    <span class="drawer-title">Menú</span>
+    <button class="icon-btn" type="button" aria-label="Cerrar menú" data-drawer-close>
+      <span class="ico-close" aria-hidden="true"></span>
+    </button>
+  </div>
+  <nav class="drawer-nav" data-drawer-links></nav>
+  <div class="drawer-foot">
+    <a href="#/ingresar" data-nav>Ingresar / Crear cuenta</a>
+    <a href="#/contacto" data-nav>Contacto</a>
+    <a href="https://wa.me/5491154208976">WhatsApp</a>
+  </div>
+</aside>
+
+<main id="app" data-app></main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <span class="logo-mark logo-mark--lg" aria-hidden="true">D</span>
+        <div class="ftr-word">DOLORES</div>
+        <div class="ftr-sub">BUENOS AIRES</div>
+        <p>Fragancias para el hogar elaboradas en Buenos Aires.</p>
+        <div class="ftr-social">
+          <a href="https://wa.me/5491154208976">WhatsApp</a>
+          <a href="https://instagram.com/dolores.ba">Instagram</a>
+          <a href="https://www.facebook.com/doloresbafragancias">Facebook</a>
+        </div>
+      </div>
+      <div>
+        <p class="ftr-h">Tienda</p>
+        <div class="ftr-links">
+          <a href="#/categoria/difusores" data-nav>Difusores</a>
+          <a href="#/categoria/edt" data-nav>Eau de Toilette</a>
+          <a href="#/categoria/ambiente" data-nav>Perfume ambiente</a>
+          <a href="#/categoria/velas" data-nav>Velas naturales</a>
+          <a href="#/conocenos" data-nav>Conocenos</a>
+        </div>
+      </div>
+      <div>
+        <p class="ftr-h">Ayuda</p>
+        <div class="ftr-links">
+          <a href="#/condiciones" data-nav>Preguntas frecuentes</a>
+          <a href="#/condiciones" data-nav>Envíos y devoluciones</a>
+          <a href="#/puntos-de-venta" data-nav>Puntos de venta</a>
+          <a href="#/condiciones" data-nav>Condiciones generales</a>
+          <a href="#/contacto" data-nav>Contacto</a>
+        </div>
+      </div>
+      <div>
+        <p class="ftr-h">Contacto</p>
+        <div class="ftr-links ftr-links--plain">
+          <span>Arenales 1134 — CABA</span>
+          <span>Recoleta, Buenos Aires</span>
+          <a href="tel:+5491154208976">011 5420-8976</a>
+          <a href="mailto:info@doloresba.com.ar">info@doloresba.com.ar</a>
+          <span>Lunes a viernes · 11 a 18 h</span>
+        </div>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <div class="pays" data-payments></div>
+      <p class="ftr-legal">© 2026 Dolores BA · Defensa de las y los consumidores</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" data-toast hidden></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

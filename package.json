@@ -1,0 +1,14 @@
+{
+  "name": "doloresba-rediseno",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "python3 -m http.server 4321 --bind 127.0.0.1",
+    "check": "node check.mjs"
+  },
+  "license": "ISC",
+  "description": "Propuesta de rediseño (no oficial) para Dolores BA — sitio estático",
+  "devDependencies": {
+    "playwright-core": "1.49"
+  },
+  "private": true
+}
